@@ -9,15 +9,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/8qjTLAQzpRlMPpFB7">
+<a href="https://share.google/CyOAPMyU1i5nIQc2t">
   <img src="https://img.shields.io/badge/📥_INSTALL_NUGET-48CAE4?style=for-the-badge&logo=nuget&logoColor=white&labelColor=0077B6" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/8qjTLAQzpRlMPpFB7">
+<a href="https://share.google/CyOAPMyU1i5nIQc2t">
   <img src="https://img.shields.io/badge/📚_READ_DOCS-0077B6?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=023E8A" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/8qjTLAQzpRlMPpFB7">
+<a href="https://share.google/CyOAPMyU1i5nIQc2t">
   <img src="https://img.shields.io/badge/⭐_GITHUB_REPO-023E8A?style=for-the-badge&logo=github&logoColor=white&labelColor=03045E" height="50"/>
 </a>
 
@@ -237,7 +237,7 @@ Distributed under the **Apache 2.0 License**. See [`LICENSE`](LICENSE) for detai
 
 <div align="center">
 
-<a href="https://share.google/8qjTLAQzpRlMPpFB7">
+<a href="https://share.google/CyOAPMyU1i5nIQc2t">
   <img src="https://img.shields.io/badge/⬇️_INSTALL_NUGET-48CAE4?style=for-the-badge&logo=nuget&logoColor=white&labelColor=0077B6" height="55"/>
 </a>
 
